@@ -122,7 +122,8 @@ export default function BenchmarkSection() {
           </div>
           <p className="mt-3 font-mono text-[11px] leading-relaxed text-neutral-600">
             Precision = <strong className="text-[#047857]">95.83%</strong> · FPR
-            = 0.55% (1/183). Header digital = 0 FP (0/11).
+            = 0.55% (1/183). Header digital = 0 FP (0/11). Catatan: seluruh 23
+            TP berasal dari cabang CPI; 1 FP berasal dari ClearType (0 TP).
           </p>
         </div>
       </div>
@@ -227,10 +228,20 @@ export default function BenchmarkSection() {
           {" — "}Imanuel Carlos L.T. (2310511143) · Abdul Faris Aufar
           (2310511154) · M. Ammar Allezandro D. (2310511128)
         </div>
-        <div>
-          DOSEN:{" "}
-          <span className="font-medium text-neutral-950">
-            Dr. Mayanda Mega Santoni, S.Komp, M.Kom.
+        <div className="flex flex-wrap items-center gap-4">
+          <a
+            href="https://github.com/Allezan/receipt-forgery-forensics"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-semibold text-[#1D4ED8] underline underline-offset-4 hover:text-[#1E40AF]"
+          >
+            GITHUB REPO ↗
+          </a>
+          <span>
+            DOSEN:{" "}
+            <span className="font-medium text-neutral-950">
+              Dr. Mayanda Mega Santoni, S.Komp, M.Kom.
+            </span>
           </span>
         </div>
       </footer>

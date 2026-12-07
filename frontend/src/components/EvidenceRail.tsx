@@ -229,12 +229,12 @@ export default function EvidenceRail({ result }: Props) {
         )}
       </section>
 
-      {/* 03 · DIGITAL INSERTION (IMI / CLEARTYPE) */}
+      {/* 03 · DIGITAL INSERTION (IMI / CLEARTYPE — EKSPERIMENTAL) */}
       <section className="p-5">
-        <div className="mb-3 flex items-center justify-between font-mono text-[10px] uppercase tracking-widest text-neutral-500">
+        <div className="mb-2 flex items-center justify-between font-mono text-[10px] uppercase tracking-widest text-neutral-500">
           <span className="inline-flex items-center gap-1.5">
             <span className="h-2 w-2 bg-[#7C3AED]" />
-            03 · DIGITAL INSERTION (IMI)
+            03 · CLEARTYPE FRINGE (EKSPERIMENTAL)
           </span>
           <span
             className={`px-1.5 py-0.5 tabular-nums font-bold ${
@@ -246,6 +246,9 @@ export default function EvidenceRail({ result }: Props) {
             N = {imi_hits.length}
           </span>
         </div>
+        <p className="mb-3 font-mono text-[10px] text-neutral-400">
+          Belum terkalibrasi (0 kandidat di val; 0 TP &amp; 1 FP di test).
+        </p>
 
         {imi_hits.length === 0 ? (
           <p className="font-mono text-xs text-neutral-500">

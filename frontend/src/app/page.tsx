@@ -195,7 +195,10 @@ export default function HomePage() {
                       Seret atau pilih citra scan struk belanja
                     </p>
                     <p className="font-mono text-xs text-neutral-500">
-                      FORMAT: .PNG (LOSSLESS DISARANKAN) / .JPG · KOMPRESI JPG BISA MENGHAPUS JEJAK SALIN-TEMPEL, JADI HASIL ASLI PADA JPG BELUM TENTU ASLI
+                      FORMAT: .PNG (LOSSLESS DISARANKAN) / .JPG
+                    </p>
+                    <p className="font-mono text-[10px] leading-relaxed text-[#B45309]">
+                      Catatan: kompresi JPG dapat menghapus jejak salin-tempel, sehingga hasil ASLI pada JPG belum tentu asli.
                     </p>
                     <p className="pt-2 text-xs text-neutral-500">
                       Lingkup: citra dokumen hasil scan (seperti dataset{" "}
