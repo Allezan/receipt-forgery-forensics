@@ -28,7 +28,6 @@ Aplikasi web forensik citra struk belanja untuk mendeteksi manipulasi nominal me
 ```text
 receipt-forgery-forensics/
 ├── backend/                     # Vercel Project #1 (FastAPI + OpenCV Klasik)
-│   ├── api/index.py             # ASGI entrypoint untuk Vercel Python
 │   ├── app/main.py              # Endpoint /api/health, /api/config, /api/analyze
 │   ├── app/forensics.py         # Pipeline 8 tahap OpenCV + exact Pure-NumPy Multi-Otsu
 │   ├── config_final.json        # Threshold terkunci hasil tuning VAL
@@ -71,7 +70,7 @@ Buka di browser: `http://localhost:3000`
 ### Project #1 — Deploy Backend (`FastAPI`)
 1. Di dashboard Vercel, klik **Add New → Project** dan import repo `receipt-forgery-forensics`.
 2. Ubah **Root Directory** menjadi **`backend`**.
-3. Framework Preset biarkan **Other** (Vercel otomatis mendeteksi `api/index.py`, `requirements.txt`, dan `vercel.json`).
+3. Framework Preset biarkan **Other** (aplikasi FastAPI ada di `app/main.py`; Vercel membaca `requirements.txt` dan `vercel.json`).
 4. Klik **Deploy** → catat URL backend yang dihasilkan (contoh: `https://receipt-forensics-api.vercel.app`).
 5. Pastikan `https://<url-backend>/api/health` mengembalikan `{"status": "ok", ...}`.
 

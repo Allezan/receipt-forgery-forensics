@@ -195,7 +195,7 @@ export default function HomePage() {
                       Seret atau pilih citra scan struk belanja
                     </p>
                     <p className="font-mono text-xs text-neutral-500">
-                      FORMAT: .PNG (LOSSLESS DISARANKAN) / .JPG
+                      FORMAT: .PNG (LOSSLESS DISARANKAN) / .JPG · KOMPRESI JPG BISA MENGHAPUS JEJAK SALIN-TEMPEL, JADI HASIL ASLI PADA JPG BELUM TENTU ASLI
                     </p>
                     <p className="pt-2 text-xs text-neutral-500">
                       Lingkup: citra dokumen hasil scan (seperti dataset{" "}
@@ -357,7 +357,7 @@ export default function HomePage() {
                       onChange={(e) => setEnableClearType(e.target.checked)}
                       className="accent-[#7C3AED]"
                     />
-                    <span>CLEARTYPE ANOMALY (Z ≥ {ctZMin})</span>
+                    <span>CLEARTYPE ANOMALY (Z ≥ {ctZMin}) · BELUM TERKALIBRASI, 0 KANDIDAT DI VAL</span>
                   </label>
                 </div>
               </div>
@@ -400,7 +400,7 @@ export default function HomePage() {
                   </li>
                   <li className="flex gap-3">
                     <span className="font-semibold text-[#D92D20]">07</span>
-                    <span>Deteksi CPI (MAD/Identik/NCC) &amp; IMI (ClearType)</span>
+                    <span>Deteksi CPI (MAD/Identik/NCC) &amp; pinggiran warna ClearType (eksperimental)</span>
                   </li>
                   <li className="flex gap-3">
                     <span className="font-semibold text-[#D92D20]">08</span>

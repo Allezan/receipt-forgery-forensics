@@ -37,7 +37,7 @@ export default function BenchmarkSection() {
           </h2>
         </div>
         <span className="font-mono text-[11px] text-neutral-500">
-          VAL-TUNED THRESHOLD · ZERO DEEP LEARNING · ZERO DATA LEAKAGE
+          AMBANG DIPILIH DI SPLIT VAL · TANPA DEEP LEARNING · SPLIT TEST DIJALANKAN SEKALI
         </span>
       </div>
 
